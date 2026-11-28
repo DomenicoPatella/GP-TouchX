@@ -39,7 +39,7 @@ You need **Google Chrome** or **Microsoft Edge** on a computer. Safari and Firef
 
 ## B. Flash Download Tool
 
-1. Download the Espressif **Flash Download Tool** for Windows. You can find the link on the Waveshare wiki page for the ESP32-S3-Touch-LCD-2.8C board or on the Espressif website.
+1. Download the Espressif **Flash Download Tool** for Windows. You can find the link in the [Waveshare documentation for the ESP32-S3-Touch-LCD-2.8C board](https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C) or on the Espressif website.
 2. Connect the board and start the tool. Choose:
    - **ChipType:** `ESP32-S3`
    - **WorkMode:** `Develop`

@@ -2,15 +2,16 @@
 
 **Touch control surface for Gig Performer** · Firmware 5.13
 
+<p align="center"><img src="images/Display.jpg" alt="GP-TouchX on the Waveshare round display" width="480"></p>
+
 🌐 English · [Italiano](it/README.md)
 
 **Index** · [Installation](INSTALLATION.md) · [First setup](QUICK_START.md) · [User guide](USER_GUIDE.md) · [Update](FIRMWARE_UPDATE.md) · [Recovery](RECOVERY.md)
 
 ---
 
-GP-TouchX turns the **Waveshare ESP32-S3-Touch-LCD-2.8C** board into a round touch controller for **Gig Performer**. The device creates its own Wi-Fi network and talks to Gig Performer over OSC: no cables to the computer while playing, no mouse on stage.
+GP-TouchX turns the [**Waveshare ESP32-S3-Touch-LCD-2.8C**](https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C) board into a round touch controller for **Gig Performer**. The device creates its own Wi-Fi network and talks to Gig Performer over OSC: no cables to the computer while playing, no mouse on stage.
 
-![Rack view](images/rack.png)
 
 ## What you can do
 
@@ -24,7 +25,7 @@ GP-TouchX turns the **Waveshare ESP32-S3-Touch-LCD-2.8C** board into a round tou
 
 ## What you need
 
-- The Waveshare ESP32-S3-Touch-LCD-2.8C board.
+- The Waveshare ESP32-S3-Touch-LCD-2.8C board ([official documentation](https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C)).
 - A USB-C **data** cable (not charge-only), for the first installation only.
 - For the first installation, a computer (Windows, macOS or Linux) with Google Chrome or Microsoft Edge.
 - The computer running Gig Performer, with Wi-Fi.
